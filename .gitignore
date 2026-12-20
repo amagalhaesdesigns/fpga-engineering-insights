@@ -18,8 +18,15 @@ work/
 transcript
 *.wlf
 *.vstf
+*.mpf
+*.mti
+*.wlf
+*.vstf
+*.vcd
+*.ucdb
 modelsim.ini
 vsim_stacktrace.vstf
+
 
 # Local and editor files
 .vscode/
@@ -28,3 +35,4 @@ vsim_stacktrace.vstf
 Thumbs.db
 Desktop.ini
 .DS_Store
+
